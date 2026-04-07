@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HobbyHours" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="colorSecondaryVariant">#018786</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+
+    <style name="Theme.HobbyHours" parent="Base.Theme.HobbyHours" />
+
+    <style name="Theme.HobbyHours.Splash" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#6200EE</item>
+        <item name="android:statusBarColor">#6200EE</item>
+    </style>
+</resources>

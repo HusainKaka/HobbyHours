@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">HobbyHours</string>
+    <string name="total_time">Total Time</string>
+    <string name="active_streaks">Active Streaks</string>
+    <string name="total_xp">Total XP</string>
+    <string name="empty_state_text">No hobbies added yet.\nTap + to get started!</string>
+    <string name="add_hobby">Add Hobby</string>
+    <string name="level_label">Level </string>
+    <string name="current_streak">Current Streak</string>
+    <string name="recent_sessions">Recent Sessions</string>
+    <string name="no_sessions">No sessions yet.\nStart your first session!</string>
+    <string name="start_session">START SESSION</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+</resources>
